@@ -43,4 +43,7 @@ eeg_project/
 
 - SVM-RBF 분류 → Task / Resting 확률 출력
 
+- <img width="232" height="348" alt="image" src="https://github.com/user-attachments/assets/be18a5d2-3580-4d66-b839-dbfbd11b3cfe" />
+
+
 https://qkrqkrrlaeeg.streamlit.app/
