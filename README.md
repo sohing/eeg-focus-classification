@@ -48,4 +48,4 @@ eeg_project/
 <img width="706" height="500" alt="image" src="https://github.com/user-attachments/assets/adf6c3d5-30a2-48da-a918-09000c3719b6" />
 
 
-https://qkrqkrrlaeeg.streamlit.app/
+주소: https://qkrqkrrlaeeg.streamlit.app/
